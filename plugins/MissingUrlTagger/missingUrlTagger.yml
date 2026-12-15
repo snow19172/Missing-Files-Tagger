@@ -1,0 +1,14 @@
+name: Missing URL Tagger
+description: Tag scenes and images that have no URL
+version: 1.0.0
+exec:
+  - python
+  - "{pluginDir}/missing_url_tagger.py"
+interface: raw
+errLog: error
+tasks:
+  - name: Tag items missing URLs
+    description: Find scenes and images with no URL and add the configured tags
+    defaultArgs:
+      dry_run: "true"
+
