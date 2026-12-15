@@ -1,0 +1,9 @@
+*.code-workspace
+.vscode*
+*.lh/*
+*/.lh/.*
+*.code-workspace
+*.log
+*.specstory*
+*__pycache__*
+*.local*

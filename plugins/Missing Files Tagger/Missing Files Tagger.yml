@@ -1,0 +1,19 @@
+name: Missing Files Tagger
+description: Tags scenes whose files are missing from disk.
+version: 1.0.0
+url: https://github.com/snow19172/Missing-Files-Tagger
+exec:
+  - python
+  - "{pluginDir}/missingFilesTagger.py"
+interface: raw
+
+settings:
+  tag_name:
+    displayName: (WIP) Name of the tag to use for scenes with missing files. Default is Missing File.
+    type: STRING
+
+tasks:
+  - name: Scan scenes for missing files
+    description: Add or remove the Missing Files tag based on file existence.
+    defaultArgs:
+      tag_name: "Missing File"
