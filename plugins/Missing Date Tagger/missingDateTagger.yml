@@ -1,0 +1,19 @@
+name: Missing Date Tagger
+description: Tags scenes whose files are missing from disk.
+version: 1.0.0
+url: https://github.com/snow19172/Missing-Files-Tagger
+exec:
+  - python
+  - "{pluginDir}/missing_date_tagger.py"
+interface: raw
+
+settings:
+  tag_name:
+    displayName: (WIP) Name of the tag to use for scenes with missing dates. Default is Missing Date.
+    type: STRING
+
+tasks:
+  - name: Tag Scenes Missing Dates
+    description: Scan all scenes and tag any with no date.
+    defaultArgs:
+      tag_name: "Missing Date"
